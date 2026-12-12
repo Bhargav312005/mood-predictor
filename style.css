@@ -1,0 +1,293 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fafafa;
+  color: #222;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #4A90E2;
+  color: white;
+  padding: 1rem 0;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+.webcam-section, .quiz-section {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  margin: 1rem;
+  width: 360px;
+}
+
+video, canvas {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+button.btn {
+  margin-top: 1rem;
+  background: #4A90E2;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button.btn:hover {
+  background: #357ABD;
+}
+
+footer {
+  margin-top: 20px;
+  color: #666;
+}
+
+.webcam-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.camera-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 320px;
+  height: 240px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#video, #overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+#overlay {
+  pointer-events: none;
+}
+
+#emotionStatus {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #00e676;
+}
+
+.btn {
+  display: inline-block;
+  background: #0078ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #005ecb;
+}
+
+/* ===== Mood Quiz Styling ===== */
+.quiz-section {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  max-width: 700px;
+  margin: 40px auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+.quiz-section h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #4b8bff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.question {
+  margin-bottom: 22px;
+  padding: 15px 20px;
+  border-radius: 12px;
+  background: #f9f9f9;
+  transition: background 0.2s ease-in-out;
+}
+
+.question:hover {
+  background: #f1f6ff;
+}
+
+.question label:first-child {
+  display: block;
+  font-weight: 600;
+  color: #222;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.question label {
+  display: block;
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: #444;
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  accent-color: #4b8bff;
+  transform: scale(1.1);
+  margin-right: 8px;
+}
+
+.btn {
+  display: block;
+  margin: 25px auto;
+  background-color: #4b8bff;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #3a74e4;
+}
+
+/* Center entire quiz section */
+.quiz-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (max-width: 600px) {
+  .quiz-section {
+    padding: 20px;
+    max-width: 90%;
+  }
+}
+
+/* ========================================================== */
+/* ✅ FINAL MAP + RECOMMENDATION STYLING (Connected Look)     */
+/* ========================================================== */
+
+/* Map styling */
+#map {
+  width: 90%;
+  height: 480px;
+  margin: 20px auto 5px; /* perfect minimal spacing */
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  border: none;
+  overflow: hidden;
+}
+
+/* Remove unwanted margins from Leaflet */
+.leaflet-container {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Recommendation box directly below map */
+/* ✅ Recommendation box perfectly aligned below map */
+.recommend-box {
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  padding: 18px 25px;
+  width: 90%;
+  max-width: 900px;
+  font-family: 'Poppins', sans-serif;
+  text-align: left;
+  margin: -5px auto 30px;  /* 🔥 pulls box closer to map */
+  position: relative;
+  top: 0;
+}
+
+
+.recommend-box h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.recommend-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.recommend-box li {
+  background: #fff;
+  border: 1px solid #e7e7e7;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin: 8px 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recommend-box li:hover {
+  transform: scale(1.01);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.recommend-box a {
+  font-weight: 600;
+  text-decoration: none;
+  color: #0a66ff;
+}
+
+.recommend-box a:hover {
+  text-decoration: underline;
+}
+
+.recommend-box p {
+  margin: 4px 0 0;
+  color: #555;
+  font-size: 0.92rem;
+}
+  .map-wrap {
+  text-align: center;
+}
+
+.map-wrap h2 {
+  color: #333;
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+}
+
+#map {
+  width: 100%;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.recommend-box {
+  margin-top: 8px; /* small space under map */
+}

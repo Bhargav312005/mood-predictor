@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EmotionFusion – Results</title>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="results.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🩵 Your Mood Results</h1>
+  </header>
+  <main>
+    <div id="resultBox">
+      <h2 id="moodLabel"></h2>
+      <p id="moodDesc"></p>
+    </div>
+    <button onclick="location.href='../index.html'">← Try Again</button>
+  </main>
+  <link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<section class="map-wrap" style="max-width:900px;margin:18px auto">
+  <h2>Recommended places for your mood</h2>
+
+  <!-- ✅ Keep only ONE map container -->
+  <div id="map" style="height:480px;border-radius:12px;overflow:hidden"></div>
+
+  <!-- ✅ Recommendation box directly below the map -->
+  <div id="recoBox" class="recommend-box">
+    <h3>📍 Suggested Spots for Your Mood</h3>
+    <ul id="recoList"></ul>
+  </div>
+</section>
+
+<!-- ✅ Map logic -->
+<script type="module" src="./map-reco.js"></script>
+
+
+
+
+</body>
+</html>

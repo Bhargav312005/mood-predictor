@@ -1,0 +1,82 @@
+[
+  {
+    "question": "How would you describe your energy right now?",
+    "options": [
+      { "text": "Very energetic and active", "value": "energetic" },
+      { "text": "Calm and balanced", "value": "calm" },
+      { "text": "A bit tired or drained", "value": "sad" }
+    ]
+  },
+  {
+    "question": "How motivated do you feel to try new things today?",
+    "options": [
+      { "text": "Excited to explore or experiment", "value": "adventurous" },
+      { "text": "Comfortable sticking to my routine", "value": "content" },
+      { "text": "Not in the mood for anything new", "value": "sad" }
+    ]
+  },
+  {
+    "question": "How are your thoughts and emotions behaving right now?",
+    "options": [
+      { "text": "Clear, positive and light", "value": "happy" },
+      { "text": "Quiet, steady and peaceful", "value": "calm" },
+      { "text": "Racing or restless", "value": "frustrated" }
+    ]
+  },
+  {
+    "question": "How do you feel about social interaction at the moment?",
+    "options": [
+      { "text": "Excited to meet or talk with others", "value": "happy" },
+      { "text": "Prefer some quiet me-time", "value": "calm" },
+      { "text": "Irritated or easily annoyed", "value": "frustrated" }
+    ]
+  },
+  {
+    "question": "Which statement fits your mood best?",
+    "options": [
+      { "text": "I feel cheerful and optimistic", "value": "happy" },
+      { "text": "I feel relaxed and at ease", "value": "content" },
+      { "text": "I feel a bit gloomy or heavy-hearted", "value": "sad" }
+    ]
+  },
+  {
+    "question": "How would you rate your mental focus?",
+    "options": [
+      { "text": "High – I can concentrate easily", "value": "energetic" },
+      { "text": "Moderate – mind is steady and clear", "value": "calm" },
+      { "text": "Low – distracted or mentally tired", "value": "sad" }
+    ]
+  },
+  {
+    "question": "Which describes your sense of inner balance?",
+    "options": [
+      { "text": "Feeling grounded and peaceful", "value": "calm" },
+      { "text": "Restless but excited", "value": "energetic" },
+      { "text": "Uneasy or tense", "value": "frustrated" }
+    ]
+  },
+  {
+    "question": "How would you react if something unexpected happens today?",
+    "options": [
+      { "text": "I’d enjoy the surprise and adapt easily", "value": "adventurous" },
+      { "text": "I’d take it calmly and think it through", "value": "content" },
+      { "text": "I’d probably feel irritated or anxious", "value": "frustrated" }
+    ]
+  },
+  {
+    "question": "How are you feeling about your surroundings right now?",
+    "options": [
+      { "text": "Inspired and full of appreciation", "value": "happy" },
+      { "text": "At peace, enjoying the moment", "value": "calm" },
+      { "text": "Disconnected or overwhelmed", "value": "sad" }
+    ]
+  },
+  {
+    "question": "What best represents your inner mindset right now?",
+    "options": [
+      { "text": "Excited and full of drive", "value": "energetic" },
+      { "text": "Curious and open to experience", "value": "adventurous" },
+      { "text": "Content and emotionally stable", "value": "content" }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MoodFusion – Mood Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ✅ Load TensorFlow.js -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.11.0"></script>
+
+  <!-- ✅ Load scripts (order matters) -->
+  <script type="module" src="script.js"></script>
+  <script type="module" src="emotion.js"></script>
+  <script type="module" src="quiz-loader.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>🎭 MoodFusion</h1>
+    <p>Discover your mood through facial expressions and a smart psychological quiz.</p>
+  </header>
+
+  <main>
+    <!-- 🎥 Webcam + Emotion Detection -->
+    <section class="webcam-section">
+      <h2>🎥 Live Emotion Detection</h2>
+      <div class="camera-wrapper">
+        <video id="video" width="320" height="240" autoplay muted></video>
+        <canvas id="overlay" width="320" height="240"></canvas>
+      </div>
+      <p id="emotionStatus">📷 Initializing camera and model...</p>
+    </section>
+
+    <!-- 🧠 Dynamic Quiz Section -->
+    <section class="quiz-section">
+      <h2>🧠 Mood Quiz</h2>
+      <form id="moodQuiz">
+        <!-- Questions will be loaded dynamically from quizData.json -->
+      </form>
+      <button type="submit" class="btn" form="moodQuiz">Analyze My Mood</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MoodFusion | Developed by Hardik Jain</p>
+  </footer>
+</body>
+</html>
